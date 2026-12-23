@@ -22,10 +22,6 @@
     "require": {
         "php": ">=5.0.0"
     },
-    "require-dev": {
-        "phpdocumentor/phpdocumentor": "*",
-        "phpunit/phpunit": "4.3.*"
-    },
     "suggest": {
         "league/oauth2-client": "Needed for Gmail's XOAUTH2 authentication system"
     },
