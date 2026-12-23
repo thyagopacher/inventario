@@ -3,7 +3,7 @@
     <head>
         <meta charset="utf-8">
         <title>Tirar Fotos</title>
-        <script type='text/javascript' src="./recursos/js/jquery-1.10.2.min.js"></script>
+        <script type='text/javascript' src="./recursos/js/jquery.min.js"></script>
         <style>
             video { border: 1px solid #ccc; display: block; margin: 0 0 20px 0; }
             #canvas {border: 1px solid #ccc; display: block; }
